@@ -39,8 +39,8 @@ while len(score.answers) < 50:
         for state in states_list:
             if state not in score.answers:
                 missed_states.append(state)
-        print("You should practice learning these states:\n", pd.DataFrame(missed_states,
-                                                                           columns=['state']))
+        print("You should practice learning these states:\n",
+              pd.DataFrame(missed_states, columns=['state']))
         screen.exitonclick()
 
 vannah.congrats()
