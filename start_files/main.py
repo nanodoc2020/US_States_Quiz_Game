@@ -20,10 +20,12 @@ vannah = Revealer()
 score = Scoreboard()
 states = pd.read_csv("50_states.csv")
 states_list = states.state.tolist()
-
+missed_states = []
 
 while len(score.answers) < 50:
     answer = screen.textinput(title="Name A State", prompt="Enter a state").title()
+    if answer in score.answers:
+        continue
     if answer in states_list:
         location = states[states["state"] == answer]
         x = location["x"].values[0]
@@ -34,6 +36,11 @@ while len(score.answers) < 50:
         score.write_score()
     else:
         vannah.game_over(answer)
+        for state in states_list:
+            if state not in score.answers:
+                missed_states.append(state)
+        print("You should practice learning these states:\n", pd.DataFrame(missed_states,
+                                                                           columns=['state']))
         screen.exitonclick()
 
 vannah.congrats()

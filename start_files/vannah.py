@@ -30,7 +30,7 @@ class Scoreboard(Turtle):
         super().__init__()
         self.penup()
         self.hideturtle()
-        self.goto(-50, 250)
+        self.goto(-75, 250)
         self.score = 0
         with open(r'data.txt', 'r') as f:
             self.highscore = int(f.read())
