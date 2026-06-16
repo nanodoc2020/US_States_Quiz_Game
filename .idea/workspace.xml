@@ -4,17 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="536a2abf-d78c-484f-b893-320b1eb0b1ed" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/us-states-game.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/start_files/50_states.csv" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/start_files/blank_states_img.gif" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/start_files/data.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/start_files/main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/start_files/vannah.py" afterDir="false" />
+    <list default="true" id="536a2abf-d78c-484f-b893-320b1eb0b1ed" name="Changes" comment="Added missing states to learn printed in the console, no action for answers already used.">
+      <change beforePath="$PROJECT_DIR$/start_files/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/start_files/main.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -31,6 +22,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "nanodoc2020"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/nanodoc2020/US_States_Quiz_Game",
+    "accountId": "e05e1c90-e071-42d8-b7c6-922b362d1413"
+  }
+}]]></component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 6,
   "fromUser": false
@@ -85,9 +88,39 @@
       <option name="presentableId" value="Default" />
       <updated>1781535621457</updated>
     </task>
+    <task id="LOCAL-00001" summary="Game mechanics complete. Flair and aesthetics can be added to taste.">
+      <option name="closed" value="true" />
+      <created>1781582838115</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1781582838115</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Added missing states to learn printed in the console, no action for answers already used.">
+      <option name="closed" value="true" />
+      <created>1781583513877</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1781583513877</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Added missing states to learn printed in the console, no action for answers already used.">
+      <option name="closed" value="true" />
+      <created>1781613708343</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1781613708343</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Game mechanics complete. Flair and aesthetics can be added to taste." />
+    <MESSAGE value="Added missing states to learn printed in the console, no action for answers already used." />
+    <option name="LAST_COMMIT_MESSAGE" value="Added missing states to learn printed in the console, no action for answers already used." />
   </component>
 </project>

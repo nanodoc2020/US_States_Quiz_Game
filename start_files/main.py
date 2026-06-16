@@ -35,13 +35,16 @@ while len(score.answers) < 50:
         score.clear()
         score.write_score()
     else:
-        vannah.game_over(answer)
-        for state in states_list:
-            if state not in score.answers:
-                missed_states.append(state)
+        missed_states = [state for state in states_list if state not in score.answers]
+        missed_states_df =pd.DataFrame(missed_states, columns=['state'])
         print("You should practice learning these states:\n",
-              pd.DataFrame(missed_states, columns=['state']))
-        screen.exitonclick()
+              missed_states_df)
+        missed_states_df.to_csv('missed_states.csv')
+        break
 
-vannah.congrats()
+if score.score == 50:
+    vannah.congrats()
+else:
+    vannah.game_over(answer)
+
 screen.exitonclick()
